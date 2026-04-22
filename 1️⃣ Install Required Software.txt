@@ -1,0 +1,49 @@
+1️⃣ Install Required Software
+Make sure the following are installed on your system:
+Python (3.8 or above)
+MySQL Server / XAMPP (for database)
+VS Code or any IDE
+Web Browser (Chrome recommended)
+
+
+2️⃣ Setup Project Folder
+Extract or open your project folder
+
+
+3️⃣ Install Required Python Packages
+Open terminal inside project folder and run:
+
+pip install flask
+pip install mysql-connector-python
+
+
+4️⃣ Setup Database
+Open phpMyAdmin / MySQL
+
+
+5️⃣ Configure Database Connection
+Open db.py and make sure:
+import mysql.connector
+
+
+6️⃣ Run the Application
+In terminal:
+python app.py
+
+
+7️⃣ Open in Browser
+Go to:
+http://127.0.0.1:5000
+
+8️⃣ Login Credentials
+Username: admin
+Password: admin123
+
+
+9️⃣ Use the System
+Now you can:
+View Dashboard
+Add Patients
+Add Doctors
+Book Appointments
+View Records

@@ -1,0 +1,148 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Background */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('/static/images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Overlay for readability */
+.overlay {
+    background: rgba(255, 255, 255, 0.88);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: linear-gradient(180deg, #1e3a8a, #2563eb);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 25px;
+    box-shadow: 4px 0 20px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+
+    background: linear-gradient(90deg, #facc15, #f97316);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Menu */
+.menu {
+    width: 100%;
+}
+
+/* Sidebar Links */
+.menu a {
+    display: block;
+    width: 100%;
+    color: #e0e7ff;
+    padding: 12px 20px;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px);
+}
+
+/* Content */
+.content {
+    margin-left: 260px;
+    padding: 30px;
+}
+
+/* Headings */
+h2 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card-box {
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card-box:hover {
+    transform: translateY(-6px);
+}
+
+/* Card Colors */
+.card-patients {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.card-doctors {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.card-appointments {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* Forms */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Tables */
+table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}

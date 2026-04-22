@@ -1,0 +1,29 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<h2>Book Appointment</h2>
+
+<form method="POST" class="card-box">
+
+<label>Patient</label>
+<select name="patient" class="form-control mb-2">
+{% for p in patients %}
+<option value="{{ p[0] }}">{{ p[1] }}</option>
+{% endfor %}
+</select>
+
+<label>Doctor</label>
+<select name="doctor" class="form-control mb-2">
+{% for d in doctors %}
+<option value="{{ d[0] }}">{{ d[1] }}</option>
+{% endfor %}
+</select>
+
+<input type="date" name="date" class="form-control mb-2">
+<input type="time" name="time" class="form-control mb-2">
+
+<button class="btn btn-warning">Book Appointment</button>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+
+<div style="width:100%; max-width:1000px;">
+
+    <h2 class="mb-4 text-center">📊 Dashboard</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card-box card-patients">
+                <h5>Total Patients</h5>
+                <h1>{{ patients }}</h1>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-box card-doctors">
+                <h5>Total Doctors</h5>
+                <h1>{{ doctors }}</h1>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card-box card-appointments">
+                <h5>Appointments</h5>
+                <h1>{{ appointments }}</h1>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
